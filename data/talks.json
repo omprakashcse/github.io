@@ -7,7 +7,7 @@
     "location": "Chennai, India",
     "description": "Research seminar at The Institute of Mathematical Sciences (IMSc), Chennai.",
     "slides": "",
-    "video": "",
+    "video": "https://www.youtube.com/watch?v=M9c5L4HXfWI",
     "abstract": ""
   },
   {
@@ -39,7 +39,7 @@
     "event": "FSTTCS 2025",
     "location": "BITS Pilani, Goa Campus, India",
     "description": "Conference presentation of the paper co-authored with Vikram Sharma. The paper is available on arXiv; a separate presentation-slide URL was not exposed by the source page.",
-    "slides": "",
+    "slides": "https://drive.google.com/file/d/1UsLR5yE9I9QrnhNPZVhtrNbjUS8SfO5b/view?usp=sharing",
     "video": "",
     "abstract": "https://arxiv.org/abs/2510.09197"
   }
