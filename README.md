@@ -40,7 +40,14 @@ Create a `talks/` folder in the repository and upload the PDF there. Use a relat
 
 ## Important
 
-- The Talks section is intentionally empty until actual presentation details are supplied. No talks, slides or videos have been invented.
+- The initial talks list is based on the supplied Google Sites Publications and Talks page. Dates and recordings were not stated there. Two IIT Madras presentation links are included as supplied by that page. The IMSc talk has no slide or video link listed. The FSTTCS presentation is listed, but a separate slide-deck URL was not available in the page text.
 - Replace the CV link with a current public PDF when ready.
 - Check institutional designation, department, email addresses and course list before public release.
 - Preview by serving the folder with a local web server (e.g. `python -m http.server`) because browser `fetch()` does not load JSON files reliably from a `file://` URL.
+
+
+## Recent homepage edits
+
+- Research interests are limited to computational complexity (especially algebraic complexity) and combinatorics (especially graph polynomials).
+- Galgotias University has been removed from the academic background timeline.
+- YouTube links in `data/talks.json` are automatically embedded in the Talks section. Add the verified YouTube URL to the `video` field for the IMSc talk, “A Characterization of the Exponential Series”.

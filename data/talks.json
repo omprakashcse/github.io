@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "year": "Not specified",
+    "type": "Research seminar",
+    "title": "A Characterization of the Exponential Series",
+    "event": "The Institute of Mathematical Sciences (IMSc)",
+    "location": "Chennai, India",
+    "description": "Research seminar at The Institute of Mathematical Sciences (IMSc), Chennai.",
+    "slides": "",
+    "video": "",
+    "abstract": ""
+  },
+  {
+    "year": "Not specified",
+    "type": "Departmental seminar",
+    "title": "New Measures of Space over Real/Complex Numbers",
+    "event": "Department of Computer Science, IIT Madras",
+    "location": "Chennai, India",
+    "description": "Presentation file linked from the previous academic website.",
+    "slides": "https://docs.google.com/presentation/d/13tHm_Q9T5Gi6EPiWhA_IxAQ9K3evc2XU/edit?ouid=111940478134728907040&rtpof=true&sd=true&usp=drive_link",
+    "video": "",
+    "abstract": ""
+  },
+  {
+    "year": "Not specified",
+    "type": "Departmental seminar",
+    "title": "New Measures of Space over Real/Complex Numbers, Parameterised Counting in Log-Space and Roots of Independence Polynomial",
+    "event": "Department of Computer Science, IIT Madras",
+    "location": "Chennai, India",
+    "description": "Presentation file linked from the previous academic website.",
+    "slides": "https://docs.google.com/presentation/d/13YcpdVut05X5rHS9nzKoHpcJqb0KqE8_/edit?ouid=111940478134728907040&rtpof=true&sd=true&usp=drive_link",
+    "video": "",
+    "abstract": ""
+  },
+  {
+    "year": 2025,
+    "type": "Conference presentation",
+    "title": "On the Roots of Independence Polynomial: Quantifying the Gap",
+    "event": "FSTTCS 2025",
+    "location": "BITS Pilani, Goa Campus, India",
+    "description": "Conference presentation of the paper co-authored with Vikram Sharma. The paper is available on arXiv; a separate presentation-slide URL was not exposed by the source page.",
+    "slides": "",
+    "video": "",
+    "abstract": "https://arxiv.org/abs/2510.09197"
+  }
+]
