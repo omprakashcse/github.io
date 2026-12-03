@@ -20,6 +20,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
         <a href="#background">Background</a>
         <a href="#teaching">Teaching</a>
         <a href="#contact">Contact</a>
@@ -40,6 +41,8 @@
           <a class="text-link" href="mailto:omprakashphd@outlook.com">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
         <div class="quick-links">
+          <a href="https://dblp.org/pid/06/8718-2.html" target="_blank" rel="noopener">DBLP ↗</a>
+          <a href="https://orcid.org/0000-0003-0482-072X" target="_blank" rel="noopener">ORCID ↗</a>
           <a href="https://sites.google.com/view/om-prakash-home/resume" target="_blank" rel="noopener">Curriculum vitae ↗</a>
         </div>
       </div>
@@ -70,20 +73,25 @@
     </section>
 
     <section class="section section-border" id="publications">
-      <div class="section-heading"><p class="eyebrow">02 / PUBLICATIONS</p><h2>Selected work</h2></div>
+      <div class="section-heading"><p class="eyebrow">02 / PUBLICATIONS</p><h2>Publications</h2></div>
       <div class="section-content">
-        <article class="publication">
-          <p class="pub-type">CONFERENCE PAPER · 2025</p>
-          <h3>On the roots of independence polynomial: Quantifying the gap</h3>
-          <p class="pub-meta">FSTTCS 2025</p>
-          <p class="pub-note">Research on the roots of the independence polynomial. Full author list, proceedings details and DOI/link can be added once the final bibliographic record is confirmed.</p>
-        </article>
-        <p class="small-note">This section is intentionally limited to a verified publication entry rather than guessing bibliographic details. Additional publications can be added from your CV or DBLP profile.</p>
+        <p class="lead">A list of my research publications. Bibliographic records are linked to DBLP; preprint versions are linked where available.</p>
+        <div id="publication-list" class="publication-list" aria-live="polite"><p class="small-note">Loading publication list…</p></div>
+        <p class="small-note">For the authoritative and most up-to-date bibliography, see <a href="https://dblp.org/pid/06/8718-2.html" target="_blank" rel="noopener">my DBLP profile</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-border" id="talks">
+      <div class="section-heading"><p class="eyebrow">03 / TALKS</p><h2>Talks & presentations</h2></div>
+      <div class="section-content">
+        <p class="lead">Conference presentations, invited talks, seminars, slides and recorded talks.</p>
+        <div id="talk-list" class="publication-list" aria-live="polite"><p class="small-note">Loading talks…</p></div>
+        <p class="small-note">Talk entries, slide PDFs and video links can be added in <code>data/talks.json</code>. See the README for instructions.</p>
       </div>
     </section>
 
     <section class="section section-border" id="background">
-      <div class="section-heading"><p class="eyebrow">03 / BACKGROUND</p><h2>Academic journey</h2></div>
+      <div class="section-heading"><p class="eyebrow">04 / BACKGROUND</p><h2>Academic journey</h2></div>
       <div class="section-content timeline">
         <article class="timeline-item"><span class="timeline-date">CURRENT</span><div><h3>Assistant Professor</h3><p class="timeline-place">IIITDM Kancheepuram · Department of Computer Science and Engineering</p><p>Teaching and research in computer science, with research interests in theoretical computer science and combinatorics.</p></div></article>
         <article class="timeline-item"><span class="timeline-date">PREVIOUS</span><div><h3>Postdoctoral Fellow</h3><p class="timeline-place">The Institute of Mathematical Sciences (IMSc), Chennai · Theoretical Computer Science</p><p>Research in theoretical computer science, including work on roots of the independence polynomial.</p></div></article>
@@ -94,7 +102,7 @@
     </section>
 
     <section class="section section-border" id="teaching">
-      <div class="section-heading"><p class="eyebrow">04 / TEACHING</p><h2>Teaching</h2></div>
+      <div class="section-heading"><p class="eyebrow">05 / TEACHING</p><h2>Teaching</h2></div>
       <div class="section-content">
         <p class="lead">I teach undergraduate computer science courses. My teaching interests include the mathematical foundations of computing, algorithms, and systems-oriented areas of computer science.</p>
         <div class="course-list"><span>Design and Analysis of Algorithms</span><span>Theory of Computation</span><span>Compiler Design</span><span>Data Structures and Algorithms</span></div>
@@ -103,7 +111,7 @@
     </section>
 
     <section class="section section-border contact-section" id="contact">
-      <div class="section-heading"><p class="eyebrow">05 / CONTACT</p><h2>Get in touch</h2></div>
+      <div class="section-heading"><p class="eyebrow">06 / CONTACT</p><h2>Get in touch</h2></div>
       <div class="section-content contact-content">
         <p class="lead">For research discussions, academic collaboration, or other professional enquiries, please feel free to write to me.</p>
         <a class="email" href="mailto:omprakashphd@outlook.com">omprakashphd@outlook.com</a>
@@ -125,6 +133,36 @@
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
       nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
     }));
+
+    const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : '';
+    async function loadList(file, target, emptyMessage, renderer) {
+      const el = document.getElementById(target);
+      try {
+        const response = await fetch(file);
+        if (!response.ok) throw new Error('Could not load data');
+        const items = await response.json();
+        el.innerHTML = items.length ? items.map(renderer).join('') : `<p class="small-note">${emptyMessage}</p>`;
+      } catch (error) {
+        el.innerHTML = `<p class="small-note">List unavailable. Please check that ${file} is present in the website repository.</p>`;
+      }
+    }
+    loadList('data/publications.json', 'publication-list', 'No publication entries found.', item => `
+      <article class="publication">
+        <p class="pub-type">${esc(item.type)} · ${esc(item.year)}</p>
+        <h3>${esc(item.title)}</h3>
+        <p class="pub-meta">${esc(item.authors)}${item.venue ? ' · ' + esc(item.venue) : ''}</p>
+        <div class="resource-links">${link(item.dblp, 'DBLP')}${link(item.paper, 'Paper / preprint')}${link(item.doi, 'DOI')}${link(item.bibtex, 'BibTeX')}</div>
+      </article>`);
+    loadList('data/talks.json', 'talk-list', 'Talk details have not been added yet. Add your presentations to data/talks.json; slides and video links will appear here automatically.', item => `
+      <article class="publication">
+        <p class="pub-type">${esc(item.type)} · ${esc(item.year)}</p>
+        <h3>${esc(item.title)}</h3>
+        <p class="pub-meta">${esc(item.event)}${item.location ? ' · ' + esc(item.location) : ''}</p>
+        <p class="pub-note">${esc(item.description || '')}</p>
+        <div class="resource-links">${link(item.slides, 'Slides')}${link(item.video, 'Video')}${link(item.abstract, 'Abstract')}</div>
+      </article>`);
+
   </script>
 </body>
 </html>

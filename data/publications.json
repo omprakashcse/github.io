@@ -1,0 +1,59 @@
+[
+  {
+    "year": 2025,
+    "type": "Conference paper",
+    "title": "On the Roots of Independence Polynomial: Quantifying the Gap",
+    "authors": "Om Prakash and Vikram Sharma",
+    "venue": "FSTTCS 2025, LIPIcs, 48:1–48:18",
+    "dblp": "https://dblp.org/rec/conf/fsttcs/0002025",
+    "paper": "https://arxiv.org/abs/2510.09197",
+    "doi": "https://doi.org/10.4230/LIPIcs.FSTTCS.2025.48",
+    "bibtex": "https://dblp.org/rec/conf/fsttcs/0002025.bib"
+  },
+  {
+    "year": 2023,
+    "type": "Journal article",
+    "title": "Parameterised Counting in Logspace",
+    "authors": "Anselm Haak, Arne Meier, Om Prakash, and B. V. Raghavendra Rao",
+    "venue": "Algorithmica 85(10): 2923–2961",
+    "dblp": "https://dblp.org/rec/journals/algorithmica/HaakMPR23",
+    "bibtex": "https://dblp.org/rec/journals/algorithmica/HaakMPR23.bib"
+  },
+  {
+    "year": 2021,
+    "type": "Conference paper",
+    "title": "Parameterised Counting in Logspace",
+    "authors": "Anselm Haak, Arne Meier, Om Prakash, and B. V. Raghavendra Rao",
+    "venue": "STACS 2021, 40:1–40:17",
+    "dblp": "https://dblp.org/rec/conf/stacs/HaakM0R21",
+    "bibtex": "https://dblp.org/rec/conf/stacs/HaakM0R21.bib"
+  },
+  {
+    "year": 2020,
+    "type": "Conference paper",
+    "title": "On Measures of Space over Real and Complex Numbers",
+    "authors": "Om Prakash and B. V. Raghavendra Rao",
+    "venue": "COCOON 2020, pp. 508–519",
+    "dblp": "https://dblp.org/rec/conf/cocoon/0002R20",
+    "bibtex": "https://dblp.org/rec/conf/cocoon/0002R20.bib"
+  },
+  {
+    "year": 2017,
+    "type": "Conference paper",
+    "title": "On Constant Depth Circuits Parameterized by Degree: Identity Testing and Depth Reduction",
+    "authors": "Purnata Ghosal, Om Prakash, and B. V. Raghavendra Rao",
+    "venue": "COCOON 2017, pp. 250–261",
+    "dblp": "https://dblp.org/rec/conf/cocoon/GhosalPR17",
+    "bibtex": "https://dblp.org/rec/conf/cocoon/GhosalPR17.bib"
+  },
+  {
+    "year": 2019,
+    "type": "Preprint",
+    "title": "Parameterised Counting Classes with Bounded Nondeterminism",
+    "authors": "Anselm Haak, Arne Meier, Om Prakash, and B. V. Raghavendra Rao",
+    "venue": "CoRR abs/1904.12156",
+    "dblp": "https://dblp.org/rec/journals/corr/abs-1904-12156",
+    "paper": "https://arxiv.org/abs/1904.12156",
+    "bibtex": "https://dblp.org/rec/journals/corr/abs-1904-12156.bib"
+  }
+]

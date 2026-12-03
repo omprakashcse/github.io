@@ -1,31 +1,46 @@
 # Om Prakash — Academic Homepage
 
-A minimal, responsive academic homepage built with plain HTML and CSS for GitHub Pages.
+Minimal, responsive academic homepage for GitHub Pages. No build system is required.
 
-## Preview locally
+## Publish / update on GitHub Pages
 
-Open `index.html` in a browser. No build tools or dependencies are required.
+1. Extract this ZIP.
+2. Upload the **contents** of `om-prakash-academic-site` to the root of your repository named `YOUR-USERNAME.github.io`.
+3. If GitHub asks, choose **Commit changes**. Existing files with the same names will be updated.
+4. In Settings → Pages, use Deploy from a branch → `main` → `/ (root)`.
+5. Visit `https://YOUR-USERNAME.github.io/`.
 
-## Publish with GitHub Pages
+## Update publications
 
-1. Create a GitHub repository named `YOUR-USERNAME.github.io` (replace with your GitHub username).
-2. Upload `index.html`, `style.css`, and `favicon.svg` to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After deployment, the site will be available at `https://YOUR-USERNAME.github.io/`.
+Edit `data/publications.json`. Each entry supports `year`, `type`, `title`, `authors`, `venue`, `dblp`, `paper`, `doi`, and `bibtex`. Remove a link field if you do not have a verified URL. The list is rendered automatically.
 
-Alternatively, use any repository name and enable Pages; the site will be published at `https://YOUR-USERNAME.github.io/REPOSITORY/`.
+The initial list was populated from the supplied DBLP profile: https://dblp.org/pid/06/8718-2.html. The 2025 FSTTCS paper links to its arXiv preprint and LIPIcs DOI. Please verify all author names and bibliographic details before treating the page as final.
 
-## Before publishing: please verify/update
+## Add talks, slides and videos
 
-- Current designation and exact department/institute wording.
-- Full citation, author list, proceedings link and DOI for the FSTTCS 2025 paper.
-- Add your Google Scholar and DBLP profile URLs if you want them in the navigation.
-- Whether to display both email addresses publicly.
-- Add any further publications, research projects, and course offerings you want listed.
+Edit `data/talks.json`. Example entry:
 
-The CV link currently points to the Resume page on the existing Google Sites website. Replace it with a direct PDF URL when convenient.
+```json
+[
+  {
+    "year": 2025,
+    "type": "Conference presentation",
+    "title": "Talk title",
+    "event": "Conference or seminar name",
+    "location": "City / online",
+    "description": "Optional short description",
+    "slides": "talks/my-slides.pdf",
+    "video": "https://www.youtube.com/watch?v=VIDEO_ID",
+    "abstract": "https://example.org/abstract"
+  }
+]
+```
 
-## Editing
+Create a `talks/` folder in the repository and upload the PDF there. Use a relative path such as `talks/my-slides.pdf`. For YouTube, use the normal watch URL; the website displays it as a link.
 
-Edit the text in `index.html`; change colours, spacing and typography in `style.css`. The page uses Google Fonts with system fallbacks. It remains usable if the font service is unavailable.
+## Important
+
+- The Talks section is intentionally empty until actual presentation details are supplied. No talks, slides or videos have been invented.
+- Replace the CV link with a current public PDF when ready.
+- Check institutional designation, department, email addresses and course list before public release.
+- Preview by serving the folder with a local web server (e.g. `python -m http.server`) because browser `fetch()` does not load JSON files reliably from a `file://` URL.
